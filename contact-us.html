@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"> LOGO</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html"> Home</a></li>
+            <li><a href="what-we-do.html"> What we do</a></li>
+            <li><a href="case-study.html"> Case Studies</a></li>
+            <li><a href=""> Solutions</a></li>
+            <li><a href=""> Team</a></li>
+            <li><a href="contact-us.html"> Contact Us</a></li>
+        </ul>
+
+        <a href="index.html" class="nav-btn">Button</a>
+
+        <!--HAMBURGER MENU-->
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+    <section class="smooth">
+        <div class="contact">
+            <h1> Get in Touch</h1>
+            <p>Reach out to us let's discuss your solutions. We're just a click away</p>
+            <i class="fa-brands fa-square-twitter" style="color:rgba(85, 172, 238, 1);"></i>
+            <i class="fa-brands fa-facebook" style="color: rgba(59, 89, 152, 1);"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="contact-form">
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fname">First Name*</label>
+                        <input type="text" id="fname" placeholder="First Name*" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lname">Last Name*</label>
+                        <input type="text" id="lname" placeholder="Last Name*" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message*</label>
+                    <textarea id="message" placeholder="Message*" required></textarea>
+                </div>
+
+                <a href="#" class="send-btn">Send Message</a>
+            </form>
+        </div>
+
+
+    </section>
+    <script src="script.js"></script>
+</body>
